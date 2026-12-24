@@ -1,7 +1,7 @@
 
 const express = require('express');
 const app = express();
-const playerRoutes = require('./routes/playerRoutes.js');
+const playerRoutes = require('./routes/studentRoutes.js');
 
 
 const port = 3000;
@@ -12,8 +12,8 @@ app.get('/', (req, res) => {
     res.send("Testing /");
 });
 
-app.use('/player', playerRoutes);
+app.use('/student', playerRoutes);
 
 app.listen(port, () => {
-    console.log("Server is running");
+    console.log("Server is running",{port});
 });
